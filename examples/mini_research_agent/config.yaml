@@ -1,0 +1,10 @@
+# Configuration surface for the guardfault audit demo — the same shapes
+# that hide real production traps.
+chat-agent:
+  plan_s: 2.0
+  answer_s: 8.0
+  frame_idle_s: 0.5      # careful: int() truncation would turn this into 0 = gate closed
+  memory:
+    recall_timeout_s: 0  # OFF — is this intent, or a typo?
+  trace:
+    trace_timeout_s: -1  # UNLIMITED — confirm the guard shares the convention
